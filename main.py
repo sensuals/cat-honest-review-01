@@ -6,18 +6,20 @@ the cat's voice first, then how hard the twist lands, one
 concrete feline detail from the shared house, tight writing,
 and freshness past the usual can opener and empty bowl jokes.
 
-This first version opens with a star rating, complains about
-the closed-door policy, then turns: the laptop is warm and
-the human has learned to sit still. The door and the laptop
-are the concrete details, and the turn from hostile to
-tolerable carries the joke.
+The locked review mirrors the human's own typing back at
+him. All day he writes the stiffest sentence in office life,
+then he begs the cat not to type the one thing a cat types
+on the same keyboard. His professional voice collapses into
+a plea, the cat holds the power, and the jjjjjj is performed
+in the text itself. One concrete detail, the shared
+keyboard, carries the verdict.
 """
 
 import os
 
 ENTRY = (
-    "Two stars. The door policy is hostile, but the laptop "
-    "is warm and he has learned to sit still."
+    "He types 'per my last email' all day, then begs me "
+    "not to type 'jjjjjj' on the same keyboard."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 120

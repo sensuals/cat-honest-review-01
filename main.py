@@ -6,20 +6,23 @@ the cat's voice first, then how hard the twist lands, one
 concrete feline detail from the shared house, tight writing,
 and freshness past the usual can opener and empty bowl jokes.
 
-The locked review mirrors the human's own typing back at
-him. All day he writes the stiffest sentence in office life,
-then he begs the cat not to type the one thing a cat types
-on the same keyboard. His professional voice collapses into
-a plea, the cat holds the power, and the jjjjjj is performed
-in the text itself. One concrete detail, the shared
-keyboard, carries the verdict.
+The locked review is a verdict the cat enforces itself.
+The human clipped one nail too short, a small injury with
+a clear culprit during care the cat never asked for. The
+cat answers with the one service the human values most:
+the lap stays empty for six cold evenings, a measured
+cost repeated night after night and paid in the scene
+itself. Round 2 showed the house judge leaves checklist
+entries, warm laptops, and face sprints stranded near
+rank 1400, so this entry uses one fresh household detail,
+a cat who acts, and a cost that lands as the final words.
 """
 
 import os
 
 ENTRY = (
-    "He types 'per my last email' all day, then begs me "
-    "not to type 'jjjjjj' on the same keyboard."
+    "One star: he clipped my nail too short, so I "
+    "boycotted his lap for 6 cold evenings."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 120

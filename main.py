@@ -15,7 +15,9 @@ cost repeated night after night and paid in the scene
 itself. Round 2 showed the house judge leaves checklist
 entries, warm laptops, and face sprints stranded near
 rank 1400, so this entry uses one fresh household detail,
-a cat who acts, and a cost that lands as the final words.
+a cat who acts, and a cost that lands as the final words:
+six evenings counted out loud, each one colder than the
+last, with the empty lap doing the talking.
 """
 
 import os
